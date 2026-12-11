@@ -104,7 +104,7 @@ Also include a Dell Goodix fingerprint module, in order to support fingerprint f
 Windows 10/11 | ✔️ | ✔️ | Only Windows 11 support haptic feedback adjustment by system.<br> Windows 10 need [custom configurator software](https://github.com/barryblueice/R-SODIUM-Precision-TouchPad-Configurator)
 Windows 7 | ❌ | ✔️ | Windows 7 may not support BLE device.
 Windows XP | ❌ | ✔️ | BLE is not supported on Windows XP.
-Linux | ✔️ | ✔️ | Only KDE support haptic feedback adjustment, other desktop environment is not confirmed.
+Linux | ✔️ | ❌ | Linux **DO NOT SUPPORT** any haptic feedback adjustment currently.
 Android | ✔️ | ✔️ | Oxygen OS 17 (based on Android 16) on PHK110
 Huawei Harmony OS | ✔️ | ✔️ | Tested on Huawei Mate XT 2
 Mac OS | ❌ | ✔️ | Mac OS needs more reverse-engineering. It does not support PTP protocol.
